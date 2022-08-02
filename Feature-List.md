@@ -27,5 +27,8 @@ New Player is an app to find fellow players that enjoy in the same games you do,
 
 * All users can look at game sessions that are related to the game they are looking for
 
+## 5. Location
 
+* All users can look at locations to see what games are available at any particular location
+* All users can look at their city and state to look at what locations they can play at
  

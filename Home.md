@@ -1,1 +1,1 @@
-Welcome to the New Player wiki!
+Welcome to the New Player wiki, a clone loosely based on Eventbrite, an app used to find game sessions near you to meet up with friends or make some new ones to play tabletop games you are both interested in! 
